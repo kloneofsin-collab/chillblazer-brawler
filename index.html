@@ -11,8 +11,8 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
-  <script type="module" crossorigin src="./assets/index-D9q5a0mS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BfN2x3Ou.css">
+  <script type="module" crossorigin src="./assets/index-BYgeqX9k.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BhYhLlJ3.css">
 </head>
 <body>
   <canvas id="game"></canvas>
@@ -52,6 +52,10 @@
     <div id="flash"></div>
     <div id="toast"></div>
     <button id="btn-ride" class="ride-btn hidden" aria-label="Ride the train">RIDE</button>
+    <button id="btn-interact" class="ride-btn interact-btn hidden" aria-label="Interact">ENTER GARAGE</button>
+    <div id="hud-hero"><b class="hh-name">CHILLBLAZER</b><span class="hh-partner">PARTNER: HAZE HUNTRESS</span></div>
+    <div id="relic-count" class="hidden"></div>
+    <div id="track-ping" class="hidden"><div class="tp-arrow"></div><div class="tp-txt"></div></div>
     <img id="art-banner" alt="" aria-live="polite">
     <img id="vp-title" alt="Verdantia Prime" aria-live="polite">
     <div id="hit-vig"></div>
@@ -74,6 +78,10 @@
       <button class="act small fly" id="b-fly" data-act="fly"><span>FLY</span></button>
       <button class="act small fly fly-only" id="b-up" data-act="up"><span>UP</span></button>
       <button class="act small fly fly-only" id="b-down" data-act="down"><span>DOWN</span></button>
+      <!-- R33: duo SWAP (always) + the seed powers (shown once the Mother Plant seed is planted) -->
+      <button class="act r33" id="b-swap" data-act="swap"><span>SWAP</span></button>
+      <button class="act r33 r33-power" id="b-power" data-act="power"><span>VINE HOLD</span></button>
+      <button class="act r33 r33-power" id="b-grenade" data-act="grenade"><span>LEAF BURST</span></button>
     </div>
   </div>
 
@@ -84,6 +92,7 @@
       <b id="map-title">NEON CITY MAP</b>
       <span id="map-north" aria-label="North is up"><i></i><b>N</b></span>
       <span id="map-hint">North is up</span>
+      <span id="map-relics"></span>
       <button id="map-fit" class="map-tool map-fit" type="button" aria-label="Show the whole city">FIT</button>
       <button id="map-zoom-out" class="map-tool" type="button" aria-label="Zoom out">&minus;</button>
       <button id="map-zoom-in" class="map-tool" type="button" aria-label="Zoom in">+</button>
